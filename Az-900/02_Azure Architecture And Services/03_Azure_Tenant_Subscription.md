@@ -12,7 +12,7 @@ Depending on the signup method and whether an organization already has a tenant,
 
 The following are the important components:
 
-<img src="https://github.com/kmitsolution/Azure/blob/main/images/Az900/az900-1.png" width=500 height=500 />
+<img src="https://github.com/kmitsolution/Azure/blob/main/images/Az900/az900-3.jpeg" width=500 height=500 />
 
 | Component                 | Description                                                                                    |
 | ------------------------- | ---------------------------------------------------------------------------------------------- |
