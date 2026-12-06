@@ -156,28 +156,7 @@ Examples include:
 
 A modem or ONT is often used along with a router to provide internet connectivity.
 
-### 2.6 Repeater
-
-A repeater receives a signal, regenerates it and retransmits it to extend the communication distance.
-
-**Example:**
-
-If a network signal becomes weak over a long cable or wireless distance, a repeater can help extend its reach.
-
-### 2.7 Hub
-
-A hub is an older networking device used to connect multiple computers.
-
-Unlike a switch, a hub sends incoming data to all its other ports.
-
-**Important points:**
-
-- Operates at the Physical Layer (Layer 1).
-- Does not learn MAC addresses.
-- Sends data to all connected ports.
-- Is less efficient than a switch.
-
-### 2.8 Firewall
+### 2.7 Firewall
 
 A firewall monitors and controls incoming and outgoing network traffic based on predefined security rules.
 
