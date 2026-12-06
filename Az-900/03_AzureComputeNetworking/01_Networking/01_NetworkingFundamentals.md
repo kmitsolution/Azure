@@ -342,38 +342,6 @@ DNS Server      : 8.8.8.8
 
 The actual values depend on your network configuration.
 
-## 5. DHCP – Dynamic Host Configuration Protocol
-
-DHCP automatically assigns IP configuration to devices.
-
-Without DHCP, an administrator would need to configure the IP settings manually on every device.
-
-### How DHCP Works
-
-DHCP commonly uses a four-step process called DORA.
-
-| Step | Name | Description |
-|---|---|---|
-| 1 | Discover | Client searches for a DHCP server. |
-| 2 | Offer | DHCP server offers an IP configuration. |
-| 3 | Request | Client requests the offered configuration. |
-| 4 | Acknowledge | DHCP server confirms the assignment. |
-
-```text
-Client                 DHCP Server
-
-  |------ Discover ------>|
-  |<------- Offer --------|
-  |------ Request ------->|
-  |<------ Acknowledge ---|
-```
-
-**Important points:**
-
-- DHCP automatically provides IP configuration.
-- DHCP uses UDP.
-- DHCP server listens on UDP port 67.
-- DHCP client uses UDP port 68.
 
 ## 6. DNS – Domain Name System
 
